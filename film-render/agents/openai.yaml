@@ -1,0 +1,4 @@
+interface:
+  display_name: "Film Render (Spectral Analog)"
+  short_description: "Physically-based spectral analog film simulation with 35mm film-strip or white borders"
+  default_prompt: "Use $film-render to render these photos with physically-based analog film simulation and ask my border preference first."

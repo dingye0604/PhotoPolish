@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spektrafilm-core"
+version = "0.3.3"
+description = "Headless physically-based spectral analog film simulation core extracted from SpektraFilm"
+requires-python = "~=3.13"
+license = { text = "GPLv3" }
+authors = [
+    { name = "Andrea Volpato", email = "volpedellenevi@gmail.com" },
+]
+dependencies = [
+    "numpy~=2.4",
+    "scipy~=1.17",
+    "colour-science~=0.4.6",
+    "scikit-image~=0.26",
+    "opt-einsum~=3.4.0",
+    "numba~=0.64",
+    "OpenImageIO~=3.1.11",
+    "pyfftw~=0.15.0",
+    "rawpy~=0.26.1",
+    "exiv2~=0.18.1",
+    "lensfunpy~=1.18.0",
+    "Pillow~=12.1",
+]
+
+[tool.setuptools]
+zip-safe = false
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["spektrafilm", "spektrafilm.*"]
+
+[tool.setuptools.package-data]
+spektrafilm = ["data/**/*"]

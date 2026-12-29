@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sensor Dust Removal (Non-AI)"
+  short_description: "Purely algorithmic RAW/JPG sensor and lens dust removal without generative AI"
+  default_prompt: "Use $sensor-dust-removal to remove sensor/lens dust spots and fibers from these RAW or JPG photos using classical non-AI image processing."
