@@ -38,13 +38,11 @@ Unless the user explicitly asks otherwise, **every rendered photo** uses:
 
 ## Runtime Python Environment
 
-Use the pre-warmed Python 3.13 environment if present (fastest, with Numba JIT cache already persisted):
+Requires a Python 3.13 environment with the headless core dependencies from [requirements.txt](./requirements.txt) installed (e.g. `uv venv --python 3.13 && uv pip install -r ./requirements.txt`). Reuse the same `.venv` across runs so Numba's JIT cache stays warm:
 
 ```powershell
-$PY = "D:\spektrafilm-0.3.3\spektrafilm-0.3.3\.venv\Scripts\python.exe"
+$PY = "<path-to-venv>\Scripts\python.exe"  # Linux/macOS: <path-to-venv>/bin/python
 ```
-
-If that path does not exist on another machine, install the headless core dependencies from [engine/pyproject.toml](./engine/pyproject.toml) into a Python 3.13 environment (e.g. `uv venv --python 3.13 && uv pip install -e ./engine`).
 
 `render_film.py` automatically prepends `./engine` to `sys.path`, so it always runs against this skill's self-contained `spektrafilm` package.
 

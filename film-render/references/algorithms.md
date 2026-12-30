@@ -36,8 +36,8 @@ rgb_in
 import sys
 from pathlib import Path
 
-# Point to the skill's extracted core
-sys.path.insert(0, r"C:\Users\Lenovo\.gemini\config\skills\film-render\engine")
+# Point to the skill's extracted core (replace with your installed skill path)
+sys.path.insert(0, str(Path("<path-to-film-render-skill>") / "engine"))
 
 from spektrafilm.runtime.api import Simulator, digest_params, init_params
 from spektrafilm.utils.io import load_image_oiio, save_image_oiio

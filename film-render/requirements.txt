@@ -1,0 +1,14 @@
+# Runtime dependencies for film-render (Python 3.13 recommended)
+# Loaded directly via sys.path from ./engine/spektrafilm (no package install needed).
+numpy~=2.4
+scipy~=1.17
+colour-science~=0.4.6
+scikit-image~=0.26
+opt-einsum~=3.4.0
+numba~=0.64
+matplotlib>=3.9
+OpenImageIO~=3.1.11
+rawpy~=0.26.1
+exiv2~=0.18.1
+lensfunpy~=1.18.0
+Pillow~=12.1

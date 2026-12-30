@@ -38,5 +38,15 @@ Requires Python 3.10+ (3.13 recommended; [`uv`](https://docs.astral.sh/uv/) reco
   ```bash
   cd film-render
   uv venv --python 3.13
-  uv pip install -e ./engine
+  uv pip install -r ./requirements.txt
   ```
+
+## License
+
+Each skill in this repository is licensed independently:
+
+- **`sensor-dust-removal`**: [MIT License](./sensor-dust-removal/LICENSE)
+- **`film-render`**:
+  - Core engine & derivative code: [GNU GPLv3](./film-render/engine/LICENSE) (derived from [SpektraFilm](https://github.com/andreavolpato/spektrafilm) by Andrea Volpato, trimmed for headless skill usage)
+  - Film/paper profiles & spectral LUTs: [CC BY-SA 4.0](./film-render/engine/spektrafilm/data/license/SPEKTRAFILM_LICENSE.txt)
+  - Bundled ICC profiles: see [ICC attributions](./film-render/engine/spektrafilm/data/icc/README.md) (CC BY-SA 3.0 / MIT)
